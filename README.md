@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- Fixed & Simplified Header Banner (GitHub Camo Proxy Friendly) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e3a8a&height=180&section=header&text=Yacine%20Kermame&fontSize=48&fontColor=f8fafc&fontAlignY=38&desc=Full%20Stack%20Engineer%20-%20Founder%20%26%20CTO&descAlignY=62&descSize=16" width="100%" alt="Yacine Kermame Header" />
+<!-- Header Banner (XML-safe: no & or special entities) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e3a8a&height=180&section=header&text=Yacine%20Kermame&fontSize=48&fontColor=f8fafc&fontAlignY=38&desc=Full%20Stack%20Engineer%20-%20Founder%20and%20CTO&descAlignY=62&descSize=16" width="100%" alt="Yacine Kermame Header" />
 
-<!-- Upgraded Typing Animation (Tokyo Night Palette) -->
+<!-- Typing Animation (Tokyo Night Palette, XML-safe) -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=45&lines=Founder+%26+CTO+%40+Agrovia+%7C+AI+%26+AgriTech;Full+Stack+%26+Mobile+Engineer+(3%2B+Years+Experience);M.Sc.+Intelligent+Systems+%7C+NVIDIA+Deep+Learning+Certified;Building+Scalable+SaaS%2C+Offline-First+Apps+%26+AI+Agents" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=45&lines=Founder+and+CTO+%40+Agrovia+%7C+AI+%2B+AgriTech;Full+Stack+%2B+Mobile+Engineer+(3%2B+Years+Experience);M.Sc.+Intelligent+Systems+%7C+NVIDIA+Deep+Learning+Certified;Building+Scalable+SaaS%2C+Offline-First+Apps+%2B+AI+Agents" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -56,13 +56,13 @@ languages:    ["Arabic (Native)", "English (Professional)", "French (Intermediat
 <br/><br/>
 
 **Applied AI, ML & Quality**  
-![YOLOv8](https://img.shields.io/badge/YOLOv8_&_Computer_Vision-1A1B27?style=flat-square&logo=opencv&logoColor=7AA2F7)
-![LLM Agents](https://img.shields.io/badge/LLM_Integration_&_Agents-1A1B27?style=flat-square&logo=openai&logoColor=7AA2F7)
+![YOLOv8](https://img.shields.io/badge/YOLOv8_Computer_Vision-1A1B27?style=flat-square&logo=opencv&logoColor=7AA2F7)
+![LLM Agents](https://img.shields.io/badge/LLM_Integration_Agents-1A1B27?style=flat-square&logo=openai&logoColor=7AA2F7)
 ![Knowledge Graphs](https://img.shields.io/badge/Knowledge_Graphs-1A1B27?style=flat-square&logo=neo4j&logoColor=7AA2F7)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-1A1B27?style=flat-square&logo=scikitlearn&logoColor=F7931E)
 ![Pandas](https://img.shields.io/badge/Pandas-1A1B27?style=flat-square&logo=pandas&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright_&_Vitest-1A1B27?style=flat-square&logo=vitest&logoColor=9ECE6A)
-![PHPUnit](https://img.shields.io/badge/PHPUnit_&_CI/CD-1A1B27?style=flat-square&logo=githubactions&logoColor=7AA2F7)
+![Playwright](https://img.shields.io/badge/Playwright_Vitest-1A1B27?style=flat-square&logo=vitest&logoColor=9ECE6A)
+![PHPUnit](https://img.shields.io/badge/PHPUnit_CI_CD-1A1B27?style=flat-square&logo=githubactions&logoColor=7AA2F7)
 
 </div>
 
@@ -75,17 +75,17 @@ languages:    ["Arabic (Native)", "English (Professional)", "French (Intermediat
     <td width="50%" valign="top">
       <h3>🌾 Agrovia</h3>
       <p>
-        <img src="https://img.shields.io/badge/Founder_%26_CTO-1A1B27?style=flat-square&color=7AA2F7" alt="Role" />
-        <img src="https://img.shields.io/badge/Funded_Startup-1A1B27?style=flat-square&color=9ECE6A" alt="Status" />
+        <img src="https://img.shields.io/badge/Founder_and_CTO-7AA2F7?style=flat-square" alt="Role" />
+        <img src="https://img.shields.io/badge/Funded_Startup-9ECE6A?style=flat-square" alt="Status" />
       </p>
-      <p>AI-powered agritech platform connecting farmers, agronomists, and service providers. Features <b>YOLOv8 crop disease detection</b>, smart recommendations, and LLM agent workflows. Backed by <b>ProtoMarket II</b>, <b>CERIST</b> & <b>GIZ</b>.</p>
+      <p>AI-powered agritech platform connecting farmers, agronomists, and service providers. Features <b>YOLOv8 crop disease detection</b>, smart recommendations, and LLM agent workflows. Backed by <b>ProtoMarket II</b>, <b>CERIST</b> &amp; <b>GIZ</b>.</p>
       <p><code>NestJS</code> <code>React</code> <code>Flutter</code> <code>FastAPI</code> <code>YOLOv8</code> <code>LLMs</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🛒 DIYAR Marketplace</h3>
       <p>
-        <img src="https://img.shields.io/badge/Multi--Vendor_E--Commerce-1A1B27?style=flat-square&color=BB9AF7" alt="Type" />
-        <img src="https://img.shields.io/badge/Production-1A1B27?style=flat-square&color=9ECE6A" alt="Status" />
+        <img src="https://img.shields.io/badge/Multi--Vendor_E--Commerce-BB9AF7?style=flat-square" alt="Type" />
+        <img src="https://img.shields.io/badge/Production-9ECE6A?style=flat-square" alt="Status" />
       </p>
       <p>Commercial multi-vendor marketplace engineered with localized <b>Arabic RTL support</b>, advanced catalog management, role-based admin dashboards, and automated shipping integrations.</p>
       <p><code>Laravel</code> <code>React.js</code> <code>TypeScript</code> <code>MySQL</code> <code>Redis</code> <code>Docker</code></p>
@@ -95,8 +95,8 @@ languages:    ["Arabic (Native)", "English (Professional)", "French (Intermediat
     <td width="50%" valign="top">
       <h3>🚜 FARMER ERP</h3>
       <p>
-        <img src="https://img.shields.io/badge/Enterprise_ERP-1A1B27?style=flat-square&color=E0AF68" alt="Type" />
-        <img src="https://img.shields.io/badge/Offline--First-1A1B27?style=flat-square&color=7DCFFF" alt="Feature" />
+        <img src="https://img.shields.io/badge/Enterprise_ERP-E0AF68?style=flat-square" alt="Type" />
+        <img src="https://img.shields.io/badge/Offline--First-7DCFFF?style=flat-square" alt="Feature" />
       </p>
       <p>Agricultural management suite built for low-connectivity environments with local <b>SQLite persistence</b>, worker tracking, financial reporting, and smart agricultural assistants.</p>
       <p><code>Flutter</code> <code>Dart</code> <code>SQLite</code> <code>React.js</code> <code>Laravel</code></p>
@@ -104,8 +104,8 @@ languages:    ["Arabic (Native)", "English (Professional)", "French (Intermediat
     <td width="50%" valign="top">
       <h3>💰 Follow My Life</h3>
       <p>
-        <img src="https://img.shields.io/badge/Personal_Finance_OS-1A1B27?style=flat-square&color=F7768E" alt="Type" />
-        <img src="https://img.shields.io/badge/Zero--Knowledge_Sync-1A1B27?style=flat-square&color=7DCFFF" alt="Feature" />
+        <img src="https://img.shields.io/badge/Personal_Finance_OS-F7768E?style=flat-square" alt="Type" />
+        <img src="https://img.shields.io/badge/Zero--Knowledge_Sync-7DCFFF?style=flat-square" alt="Feature" />
       </p>
       <p>Local-first personal finance intelligence app featuring <b>double-entry ledger tracking</b>, virtual envelope budgeting, and encrypted cloud synchronization via Supabase.</p>
       <p><code>Flutter</code> <code>Drift</code> <code>Riverpod</code> <code>Supabase</code></p>
