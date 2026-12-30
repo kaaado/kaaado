@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner (XML-safe: no & or special entities) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e3a8a&height=180&section=header&text=Yacine%20Kermame&fontSize=48&fontColor=f8fafc&fontAlignY=38&desc=Full%20Stack%20Engineer%20-%20Founder%20and%20CTO&descAlignY=62&descSize=16" width="100%" alt="Yacine Kermame Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e3a8a&height=180&section=header&text=Yacine%20Abdelsoltane%20Kermame&fontSize=48&fontColor=f8fafc&fontAlignY=38&desc=Full%20Stack%20Engineer%20-%20Founder%20and%20CTO&descAlignY=62&descSize=16" width="100%" alt="Yacine Kermame Header" />
 
 <!-- Typing Animation (Tokyo Night Palette, XML-safe) -->
 <a href="https://git.io/typing-svg">
